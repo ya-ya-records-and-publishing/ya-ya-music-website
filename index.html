@@ -3,12 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ya Ya Records &amp; Publishing — Music from the Netherlands</title>
-  <meta name="description" content="Explore the music of Ya Ya Records &amp; Publishing. Listen to our artists, featured releases and handpicked Spotify playlists.">
+  <title>Ya Ya Records &amp; Publishing — Record Label &amp; Music Publisher</title>
+  <meta name="description" content="Discover new music from Ya Ya Records &amp; Publishing. Meet our artists, explore the catalogue and listen to playlists curated in Wieringerwaard, the Netherlands.">
   <meta name="theme-color" content="#130c08">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ya Ya Records &amp; Publishing">
+  <meta property="og:description" content="Meet the artists, explore the releases and listen to playlists curated by Ya Ya.">
+  <meta property="og:image" content="https://ya-ya-records-and-publishing.github.io/ya-ya-music-website/covers/bp-love.jpg">
+  <meta property="og:image:alt" content="BP Love by Jessica Allossery and The Butterfly Room">
   <link rel="icon" href="icon.jpg">
-  <link rel="stylesheet" href="style.css?v=2">
-  <script defer src="site.js?v=2"></script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script defer src="site.js?v=3"></script>
 </head>
 <body id="top">
   <a class="skip" href="#name">Skip to content</a>
@@ -36,22 +41,27 @@
       </header>
       <div class="wrap hero-grid">
         <div class="intro">
-          <h1 id="name">Ya Ya Records<br><em>&amp; Publishing</em></h1>
+          <h1 id="name" tabindex="-1">Ya Ya Records<br><em>&amp; Publishing</em></h1>
           <p>Making waves in the ocean of songs.</p>
           <div class="actions">
             <a class="pill solid" href="https://open.spotify.com/user/yayarecords"><svg aria-hidden="true"><use href="#spotify"/></svg> Listen on Spotify</a>
             <a class="explore" href="#Releases">Explore releases <svg aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
         </div>
-        <section class="showcase" aria-label="Featured videos" aria-roledescription="carousel">
-          <a class="record" href="https://www.youtube.com/watch?v=KwRX6_pk2es" data-video="KwRX6_pk2es" aria-label="Watch BP Love by Jessica Allossery &amp; The Butterfly Room">
+        <section class="showcase" aria-label="Records and videos" aria-roledescription="carousel">
+          <a class="record" draggable="false" href="https://www.youtube.com/watch?v=KwRX6_pk2es" aria-label="Watch BP Love by Jessica Allossery &amp; The Butterfly Room">
             <span class="disc" aria-hidden="true"><span class="centre"></span></span>
-            <span class="sleeve"><img width="1440" height="1440" fetchpriority="high" src="bp-love.jpg?v=2" alt=""></span>
+            <span class="sleeve"><img width="1440" height="1440" fetchpriority="high" draggable="false" src="covers/bp-love.jpg" alt=""></span>
           </a>
+          <div class="progress" aria-hidden="true" hidden>
+            <span class="position">01</span><span class="track"><span></span></span><span class="total"></span>
+          </div>
           <div class="selector">
             <div class="caption" aria-live="polite" aria-atomic="true">
+              <span class="sr-only"></span>
               <strong>BP Love</strong>
-              <span>Jessica Allossery &amp; The Butterfly Room</span>
+              <span class="credit">Jessica Allossery &amp; The Butterfly Room</span>
+              <a class="listen" href="https://www.youtube.com/watch?v=KwRX6_pk2es"><svg aria-hidden="true"><use href="#play"/></svg><span>Watch video</span></a>
             </div>
             <div class="controls" hidden>
               <button aria-label="Previous release"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
@@ -64,34 +74,34 @@
     <section class="wrap block" id="Playlists">
       <div class="section-head">
         <h2>Curated <em>playlists</em></h2>
-        <a class="more" href="https://open.spotify.com/user/yayarecords/playlists"><svg aria-hidden="true"><use href="#spotify"/></svg> All playlists <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="more" href="https://open.spotify.com/user/yayarecords/playlists"><svg aria-hidden="true"><use href="#spotify"/></svg> All playlists on Spotify <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <div class="playlists">
         <a href="https://open.spotify.com/playlist/58hvpTZso6q0YIV7ZcoFgq" aria-label="Late Night Mood on Spotify">
-          <span class="art"><img src="late-night.jpg" width="300" height="300" alt="Late Night Mood"><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></span>
+          <span class="art"><img src="covers/late-night.jpg" width="300" height="300" alt="Late Night Mood"><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></span>
         </a>
         <a href="https://open.spotify.com/playlist/6PMc5uqcO1CE21umh4oWuV" aria-label="Velvet Hush on Spotify">
-          <span class="art"><img src="velvet.jpg" width="300" height="300" alt="Velvet Hush"><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></span>
+          <span class="art"><img src="covers/velvet.jpg" width="300" height="300" alt="Velvet Hush"><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></span>
         </a>
         <a href="https://open.spotify.com/playlist/3llC1uzc7G61XktQpT0pgr" aria-label="The Dreams We Are Made Of on Spotify">
-          <span class="art"><img src="dreams.jpg" width="300" height="300" alt="The Dreams We Are Made Of"><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></span>
+          <span class="art"><img src="covers/dreams.jpg" width="300" height="300" alt="The Dreams We Are Made Of"><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></span>
         </a>
         <a href="https://open.spotify.com/playlist/4r1OMbyRN6tORJWeBmGcrA" aria-label="Coffee With Crooners on Spotify">
-          <span class="art"><img src="crooners.webp" width="300" height="300" alt="Coffee With Crooners"><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></span>
+          <span class="art"><img src="covers/crooners.webp" width="300" height="300" alt="Coffee With Crooners"><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></span>
         </a>
         <a href="https://open.spotify.com/playlist/6OQkXABsegFjglIiQYVZqA" aria-label="Once In A Blue Moon on Spotify">
-          <span class="art"><img src="blue-moon.webp" width="300" height="300" alt="Once In A Blue Moon"><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></span>
+          <span class="art"><img src="covers/blue-moon.webp" width="300" height="300" alt="Once In A Blue Moon"><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></span>
         </a>
         <a href="https://open.spotify.com/playlist/5vqrYl4k79l1FyskZzuWV4" aria-label="Ikigai on Spotify">
-          <span class="art"><img src="ikigai.webp" width="300" height="300" alt="Ikigai"><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></span>
+          <span class="art"><img src="covers/ikigai.webp" width="300" height="300" alt="Ikigai"><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span></span>
         </a>
       </div>
     </section>
     <div class="wrap label block">
       <section id="About">
         <h2>About <em>Ya Ya</em></h2>
-        <p>We’re an independent record label and music publisher based in Wieringerwaard, the Netherlands. We’ve released more than 500 records with artists, songwriters and composers.</p>
-        <p>We look for songs that stay with you for decades. You’ll hear music from our catalogue in films, commercials and television series.</p>
+        <p>Ya Ya is an independent record label and music publisher in Wieringerwaard, the Netherlands. We’ve worked with artists, songwriters and composers on more than 500 releases.</p>
+        <p>From YuMe’s solo piano to the dance tracks of Funky Fruit, we look for songs that stay with you. You can also hear our music in films, TV series and commercials.</p>
       </section>
       <section id="Artists">
         <h2>Our <em>artists</em></h2>
@@ -111,81 +121,85 @@
           <h2>Featured <em>releases</em></h2>
           <a class="more" href="https://open.spotify.com/playlist/0RvAriO2Da2GwxtUoc2fa8"><svg aria-hidden="true"><use href="#spotify"/></svg> Ya Ya’s Fruit Cocktail <svg aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
+        <!-- The record selector also uses these links, titles, credits and cover images. -->
         <div class="catalogue">
           <a href="https://open.spotify.com/track/4H6huybuIXixEEvEFBiltj" aria-label="Listen to One Life by Bunch Of Grapes on Spotify">
-            <span class="art"><img loading="lazy" src="one-life.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
+            <span class="art"><img loading="lazy" src="covers/one-life.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
             <h3>One Life</h3>
             <p>Bunch Of Grapes</p>
           </a>
           <a href="https://open.spotify.com/track/1uGpIxtv8pofHlJ5O60ZO5" aria-label="Listen to River Of Gold by Marcel Kapteijn on Spotify">
-            <span class="art"><img loading="lazy" src="river-of-gold.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
+            <span class="art"><img loading="lazy" src="covers/river-of-gold.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
             <h3>River Of Gold</h3>
             <p>Marcel Kapteijn</p>
           </a>
           <a href="https://open.spotify.com/track/0YUweI9XATjq8Wn5Llb1gW" aria-label="Listen to Float (Vocal Edit) by OXALIS, D on Spotify">
-            <span class="art"><img loading="lazy" src="float-vocal-edit.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
+            <span class="art"><img loading="lazy" src="covers/float-vocal-edit.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
             <h3>Float (Vocal Edit)</h3>
             <p>OXALIS, D</p>
           </a>
           <a href="https://open.spotify.com/track/0quGcjPmKx83IghLfgcS3P" aria-label="Listen to What Makes A King by Marcel Kapteijn on Spotify">
-            <span class="art"><img loading="lazy" src="what-makes-a-king.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
+            <span class="art"><img loading="lazy" src="covers/what-makes-a-king.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
             <h3>What Makes A King</h3>
             <p>Marcel Kapteijn</p>
           </a>
           <a href="https://open.spotify.com/track/5H2dGWVl476Fusgvmbw0B7" aria-label="Listen to Bring Back Tomorrows by Survivalkid on Spotify">
-            <span class="art"><img loading="lazy" src="bring-back-tomorrows.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
+            <span class="art"><img loading="lazy" src="covers/bring-back-tomorrows.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
             <h3>Bring Back Tomorrows</h3>
             <p>Survivalkid</p>
           </a>
           <a href="https://open.spotify.com/track/1UtapDuFUYbZMdbF9UZIH4" aria-label="Listen to Gimme by Funky Fruit on Spotify">
-            <span class="art"><img loading="lazy" src="gimme.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
+            <span class="art"><img loading="lazy" src="covers/gimme.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
             <h3>Gimme</h3>
             <p>Funky Fruit</p>
           </a>
           <a href="https://open.spotify.com/track/3nIxyMaQPG4SejKvsQA5Uj" aria-label="Listen to Teach Me To Love by Bunch Of Grapes on Spotify">
-            <span class="art"><img loading="lazy" src="teach-me-to-love.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
+            <span class="art"><img loading="lazy" src="covers/teach-me-to-love.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
             <h3>Teach Me To Love</h3>
             <p>Bunch Of Grapes</p>
           </a>
           <a href="https://open.spotify.com/track/4Ia7j63aJT5RVpnqcUGq7B" aria-label="Listen to I Can’t Lie To My Heart by Bunch Of Grapes on Spotify">
-            <span class="art"><img loading="lazy" src="i-can-t-lie-to-my-heart.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
+            <span class="art"><img loading="lazy" src="covers/i-can-t-lie-to-my-heart.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
             <h3>I Can’t Lie To My Heart</h3>
             <p>Bunch Of Grapes</p>
           </a>
           <a href="https://open.spotify.com/track/6a8U8DihiuewRpRQ2OOCVU" aria-label="Listen to Kite by YuMe on Spotify">
-            <span class="art"><img loading="lazy" src="kite.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
+            <span class="art"><img loading="lazy" src="covers/kite.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
             <h3>Kite</h3>
             <p>YuMe</p>
           </a>
           <a href="https://open.spotify.com/track/6718WRgJeyaMF7G7SZF9Su" aria-label="Listen to Ensamhet by YuMe on Spotify">
-            <span class="art"><img loading="lazy" src="ensamhet.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
+            <span class="art"><img loading="lazy" src="covers/ensamhet.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
             <h3>Ensamhet</h3>
             <p>YuMe</p>
           </a>
           <a href="https://open.spotify.com/track/5DADTN2qOa1cC9ivT6zV4n" aria-label="Listen to We’re Stardust by Mocean, Kirsa Moonlight on Spotify">
-            <span class="art"><img loading="lazy" src="we-re-stardust.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
+            <span class="art"><img loading="lazy" src="covers/we-re-stardust.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
             <h3>We’re Stardust</h3>
             <p>Mocean, Kirsa Moonlight</p>
           </a>
           <a href="https://open.spotify.com/track/2OmryEg5RrSw2XIhS89cKK" aria-label="Listen to A Lighthouse by Blue Hue, Christina Barrett on Spotify">
-            <span class="art"><img loading="lazy" src="a-lighthouse.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
+            <span class="art"><img loading="lazy" src="covers/a-lighthouse.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
             <h3>A Lighthouse</h3>
             <p>Blue Hue, Christina Barrett</p>
           </a>
           <a href="https://open.spotify.com/track/6Wl0E1qM5DMe4C4SqlZggV" aria-label="Listen to I’ll Never Tire Of You by Blue Hue, Christina Barrett on Spotify">
-            <span class="art"><img loading="lazy" src="i-ll-never-tire-of-you.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
+            <span class="art"><img loading="lazy" src="covers/i-ll-never-tire-of-you.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
             <h3>I’ll Never Tire Of You</h3>
             <p>Blue Hue, Christina Barrett</p>
           </a>
           <a href="https://open.spotify.com/track/1LRm0dAdk7IEuQDXDs9pIG" aria-label="Listen to Till The River Runs Dry by Bunch Of Grapes on Spotify">
-            <span class="art"><img loading="lazy" src="till-the-river-runs-dry.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
+            <span class="art"><img loading="lazy" src="covers/till-the-river-runs-dry.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
             <h3>Till The River Runs Dry</h3>
             <p>Bunch Of Grapes</p>
           </a>
           <a href="https://open.spotify.com/track/3EMW8uImDU4SfrtNMleX7v" aria-label="Listen to Eyes On The Road by Marcel Kapteijn on Spotify">
-            <span class="art"><img loading="lazy" src="eyes-on-the-road.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
+            <span class="art"><img loading="lazy" src="covers/eyes-on-the-road.jpg" alt="" width="960" height="960"><span class="play"><svg aria-hidden="true"><use href="#spotify"/></svg></span></span>
             <h3>Eyes On The Road</h3>
             <p>Marcel Kapteijn</p>
+          </a>
+          <a class="playlist-end" href="https://open.spotify.com/playlist/0RvAriO2Da2GwxtUoc2fa8">
+            <svg aria-hidden="true"><use href="#spotify"/></svg>Full playlist <svg aria-hidden="true"><use href="#arrow"/></svg>
           </a>
         </div>
       </div>
@@ -195,13 +209,13 @@
     <div class="wrap block">
       <div class="section-head">
         <h2>Get in <em>touch</em></h2>
-        <a class="pill outline" href="https://mailchi.mp/de426a24157c/yaya-newsletter-signup">Join our newsletter <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="pill outline" href="https://mailchi.mp/de426a24157c/yaya-newsletter-signup">Sign up for our newsletter <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
       <div class="contact">
         <address>Ya Ya Records &amp; Publishing<br>
           <a href="https://maps.google.com/maps?q=Wieringerwaardweg+6,+1766+EA+Wieringerwaard,+Netherlands">Wieringerwaardweg 6<br>1766 EA Wieringerwaard<br>The Netherlands</a>
         </address>
-        <div>Inquiries &amp; licensing<br><a href="mailto:contact@yayamusic.nl">contact@yayamusic.nl</a><br><a href="tel:+31224221420">+31 (224) 221420</a></div>
+        <div>Licensing &amp; enquiries<br><a href="mailto:contact@yayamusic.nl">contact@yayamusic.nl</a><br><a href="tel:+31224221420">+31 224 221 420</a></div>
         <div>Invoices<br><a href="mailto:finance@yayamusic.nl">finance@yayamusic.nl</a></div>
         <div class="social">
           <a href="https://open.spotify.com/user/yayarecords">Spotify <svg aria-hidden="true"><use href="#arrow"/></svg></a>
